@@ -1,0 +1,1 @@
+KKE_BUCKET_NAME = "datacenter-s3-289683545-t4q2"
