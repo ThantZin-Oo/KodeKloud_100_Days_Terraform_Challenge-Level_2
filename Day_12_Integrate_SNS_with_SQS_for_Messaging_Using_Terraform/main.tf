@@ -12,7 +12,7 @@ data "aws_iam_policy_document" "sqs_queue_policy" {
     effect = "Allow"
     principals {
       type        = "Service"
-      identifiers = "sns.amazonaws.com"
+      identifiers = ["sns.amazonaws.com"]
     }
     actions = [
       "SQS:SendMessage",
